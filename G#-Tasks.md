@@ -4,11 +4,11 @@ Auf dieser Seite sind die Ergebnisse, der einzelnen Aufgaben die für den nächs
 ## Aufgaben für G1:
 
 1. Erklären Sie die fünf wesentlichen Elemente des frühen Web, die immer noch die Kernelemente des modernen Web sind!
-_* URL (Uniform Resource Locator), identifiziert eine bestimmte Quelle im WWW_
-_* HTTP (Hyper Text Transfer Protocol), beschreibt wie Requests und Responses arbeiten_
-_* HTML (Hyper Text Markup Language, um Dokumente zu erstellen und zu veröffentlichen_
-_* Browser, um die HTTP Requests zu senden und Responses zu erhalten und HTML Dokumente anzuzeigen_
-_* Web-Server, der auf die Requests eines Browsers mit einem Response antworten kann_
+* URL (Uniform Resource Locator), identifiziert eine bestimmte Quelle im WWW
+* HTTP (Hyper Text Transfer Protocol), beschreibt wie Requests und Responses arbeiten
+* HTML (Hyper Text Markup Language, um Dokumente zu erstellen und zu veröffentlichen
+* Browser, um die HTTP Requests zu senden und Responses zu erhalten und HTML Dokumente anzuzeigen
+* Web-Server, der auf die Requests eines Browsers mit einem Response antworten kann
 2. Beschreiben Sie Vor- und Nachteile von Browser-basierten Anwendungen im Vergleich zu installierten Anwedungen!
 3. Was versteht man unter dem Begriff Request for Comments (RFC)?
 4. Was versteht man unter dem Client/Server Paradigma der Interaktion? Wie ist es vom peer-to-peer Paradigma abzugrenzen?
