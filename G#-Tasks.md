@@ -15,6 +15,7 @@ Auf dieser Seite sind die Ergebnisse, der einzelnen Aufgaben die für den nächs
  * Nachteile: Aktive Internetverbindung benötigt, private Daten in der Cloud, anderer Browser - andere Optik/Funktion, 
   Plug-In-Sperre (iOS - Adobe Flash)
 3. Was versteht man unter dem Begriff Request for Comments (RFC)?
+ * RFC steht für Request For Comments und gemeint ist damit eine Sammlung von Internet und WWW Protokollen, Konzepten und Standards. Zum Beispiel das Hyper Text Transfer Protocol (HTTP), dass zum Datenaustausch zwischen z.B. Server und Clients dient. Bis heute werden dort neue Standards veröffentlicht. 
 4. Was versteht man unter dem Client/Server Paradigma der Interaktion? Wie ist es vom peer-to-peer Paradigma abzugrenzen?
 5. Beschreiben Sie Aufbau und Rolle des Uniform Ressource Locator!
  * URL besteht aus: „subdomain.www.testdomain.com“ es können unbegrenzt viele Subdomains existieren
@@ -25,6 +26,7 @@ Auf dieser Seite sind die Ergebnisse, der einzelnen Aufgaben die für den nächs
  * Top-Level-Domain -> Fourth-Level-Domain
  * allgemein -> spezifisch
 6. Was versteht man unter dem Begriff Ressource?
+ * Ressourcen sind unter anderem Dateien und Netzwerkdienste, die bereitgestellt werden z.B. über Server. Des Weiteren sind Ressourcen auch Informationsquellen.
 7. Was versteht man unter URL, URN, URI?
  * URL:  s. Antwort 5
  * URN: Uniform Ressource Name - Bezeichnet Objekte mit einem eindeutigen Namen einer Online-Ressource
@@ -35,6 +37,7 @@ Auf dieser Seite sind die Ergebnisse, der einzelnen Aufgaben die für den nächs
    IP-Adressen nicht gut merken können, gibt es Namen
 9. Beschreiben Sie die wesentlichen Schritte des domain name address resolution process!
 10. Wie viele request Operationen werden zum Anzeigen einer einzelnen Web Seite ausgeführt?
+ * Es ist wenigstens 1 Request erforderlich.
 11. Erklären Sie den Unterschied zwischen statischen und dynamischen Web Seiten!
  * 11. Statische Seiten (HTML) haben einen bestimmten Inhalt der beim Aufruf der Seite geladen wird. Seiten mit PHP können
    Inhalt dynamisch Anpassen und nachladen wenn ein entsprechender Request erfolgt. 
@@ -42,4 +45,5 @@ Auf dieser Seite sind die Ergebnisse, der einzelnen Aufgaben die für den nächs
  * Anwendungslogik trennt die Logik eines Softwaresystems von der technischen Implementierung, Präsentationslogik beschreibt
    die Darstellung der Informationen
 13. Erklären Sie das Konzept der HTTP Status Codes!
+ * Die HTTP Status Codes werden bei dem Response des Servers zurückgegeben und sind außerdem Integerwerte. Sie beschreiben den Status des Requests. Gemeint ist damit, ob die Anfrage erfolgreich war (Codes mit 2XX) oder ob irgendwelche Fehler aufgetreten sind (z.B. Client-Fehler 4XX).
 14. Was versteht man unter einem Servlet?
