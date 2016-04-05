@@ -45,5 +45,5 @@ Auf dieser Seite sind die Ergebnisse, der einzelnen Aufgaben die für den nächs
  * Anwendungslogik trennt die Logik eines Softwaresystems von der technischen Implementierung, Präsentationslogik beschreibt
    die Darstellung der Informationen
 13. Erklären Sie das Konzept der HTTP Status Codes!
- * Die HTTP Status Codes werden bei dem Response des Servers zurückgegeben und sind außerdem Integerwerte. Sie beschreiben den Status des Requests. Gemeint ist damit, ob die Anfrage erfolgreich war (Codes mit 2XX) oder ob irgendwelche Fehler aufgetreten sind (z.B. Client-Fehler 4XX).
+ * Die HTTP Status Codes werden bei dem Response des Servers zurückgegeben und sind außerdem Integerwerte. Sie beschreiben den Status des Requests. Gemeint ist damit, ob die Anfrage erfolgreich war (Codes mit 2XX) oder ob irgendwelche Fehler aufgetreten sind (z.B. Client-Fehler 4XX). 
 14. Was versteht man unter einem Servlet?
