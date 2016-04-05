@@ -9,7 +9,11 @@ Auf dieser Seite sind die Ergebnisse, der einzelnen Aufgaben die für den nächs
  * HTML (Hyper Text Markup Language, um Dokumente zu erstellen und zu veröffentlichen
  * Browser, um die HTTP Requests zu senden und Responses zu erhalten und HTML Dokumente anzuzeigen
  * Web-Server, der auf die Requests eines Browsers mit einem Response antworten kann
-2. Beschreiben Sie Vor- und Nachteile von Browser-basierten Anwendungen im Vergleich zu installierten Anwedungen!
+2. Beschreiben Sie Vor- und Nachteile von Browser-basierten Anwendungen im Vergleich zu installierten Anwendungen!
+ * Vorteile: Erreichbar von allen Internet-fähigen Geräten, Plattformübergreifend, Roll-out von Updates, geringerer
+   Sicherheitsaufwand (alle Daten an einem Ort)
+ * Nachteile: Aktive Internetverbindung benötigt, private Daten in der Cloud, anderer Browser - andere Optik/Funktion, 
+  Plug-In-Sperre (iOS - Adobe Flash)
 3. Was versteht man unter dem Begriff Request for Comments (RFC)?
 4. Was versteht man unter dem Client/Server Paradigma der Interaktion? Wie ist es vom peer-to-peer Paradigma abzugrenzen?
 5. Beschreiben Sie Aufbau und Rolle des Uniform Ressource Locator!
