@@ -59,6 +59,24 @@ Ein Client baut immer eine Verbindung zum Server auf nach dem Requests / Respons
 ## Aufgaben für G2:
 
 1. Erklären Sie die Unterschiede geläufiger Standards für Zeichensätze im Web!
+* ASCII
+* * Tabelle mit maximal 256 Zeichen bzw 128 für 7 Bit pro Byte
+* * Ein Zeichen pro Byte
+* * Englischer Zeichensatz - Keine deutschen Umlaute
+* * Bei Kommunikation Extra Aufwand mit unterschiedlichen Tabellen (z. B. Englisch <-> Russisch)
+
+*ISO
+* * 256 unterschiedliche Zeichen
+* * Ersten 128 Zeichen von ASCII (0-127)
+* * In HTML Darstellung durch Zeichen-Entities (z. B. &uuml für u umlaut)
+* * Jede Region eigene ISO Tabelle für eigenen Sprachraum
+
+* Unicode
+* * Löst sämtliche Koderirungsprobleme bei Kommunikation im Internet
+* * Über 100000 Zeichen
+* * UTF-8 am häufigsten verwendet (8 Bit = 1 Byte)
+* * Ersten 127 Zeichen identisch mit ASCII
+* * Einfache Sortierung von UTF-8 Zeichen
 
 2. Erklären Sie das Konzept von Auszeichnungssprachen (Markup Landtages)!
 
@@ -69,14 +87,61 @@ Ein Client baut immer eine Verbindung zum Server auf nach dem Requests / Respons
 5. Erklären Sie den Unterschied zwischen Wohlgeformtheit und Gültigkeit von XML Dokumenten!
 
 6. Was ist ein Element in einem XML Dokument?
+Elemente in XML werden durch folgende notation dargestellt: <element>…</element>
+In der DTD (Document Type Definition) können für Elemente Typen definiert werden, dabei werden Name und mögliche Inhalte des Elements festgelegt.
+Elemente sind beliebig tief verschachtelbar und in der Regel gibt es auch nur ein Wurzelelement und viele Unterelemente. Beispiel:
+
+><person>
+>	<name>Max</name>
+>	<geburtsdatum>
+>		<tag>7</tag>
+>		<monat>11</monat>
+>		<jahr>1994</jahr>
+>	</geburtsdatum>
+></person>
+
 
 7. Erklären Sie das Konzept der namespaces!
 
 8. Erklären Sie den folgenden regulären Ausdruck recipe (title,date,ingredient*,preparation,comment?,  nutrition,related*)!
 
 9. Entwerfen Sie eine XML Sprache für Fahranweisungen. Als Beispiel für Fahranweisungen mag driving.txt dienen. Auch wenn grob-granulare Lösungen möglich sind, sollte hier eine fein-granulare Lösung entwickelt werden, damit eine automatische Verarbeitung etwa durch einen "Navigationsasssistenten" möglich wäre. Konvertieren Sie driving.txt in die von Ihnen entwickekte XML Sprache!
-
+><driveassistent>
+>	<start>
+>		<address>
+>			<street></street>
+>			<city></city>
+>			<zipcode></zipcode>
+>			<state></state>
+>		</address>
+>	</start>
+>	<destination>
+>		<address>
+>			<street></street>
+>			<city></city>
+>			<zipcode></zipcode>
+>			<state></state>
+>		</address>
+>	</destination>
+>	<directions>
+>		<id></id>
+>		<action></action>
+>		<street></street>
+>		<description></description>
+>		<length></length>
+>	</direction>
+></driveassistent>
 10. Entwerfen Sie eine Schemasprache für die in der vorigen Aufgabe entwickelte XML Sprache!
+
+11. Schreiben Sie ein gültiges Instanzdokument für das Schema movies.xsd, das jedes deklarierte Element mindestens einmal verwendet!
+
+12. Betrachten Sie die XML Schema Definition der Sprache XSLT 2.0 (Auch wenn eine Auseinandersetzung mit der Sprache XSLT in diesem Kapitel sinnvoll wäre, ist ein Verständnis von XSLT zur Bearbeitung der Übungsaufgabe nicht erforderlich)!
+
+13. Erklären Sie die Definition des comment Elements inklusive der Typen auf die die Definition Bezug nimmt!
+
+14. Erklären Sie das Inhaltsmodell des function Elements!
+
+15. XMLLösungenSoSe15 Lösungen zu den Konstruktiven XML Aufgaben10. Entwerfen Sie eine Schemasprache für die in der vorigen Aufgabe entwickelte XML Sprache!
 
 11. Schreiben Sie ein gültiges Instanzdokument für das Schema movies.xsd, das jedes deklarierte Element mindestens einmal verwendet!
 
