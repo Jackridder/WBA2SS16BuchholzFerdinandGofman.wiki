@@ -110,6 +110,13 @@ Elemente sind beliebig tief verschachtelbar und in der Regel gibt es auch nur ei
 7. Erklären Sie das Konzept der namespaces!
 
 8. Erklären Sie den folgenden regulären Ausdruck recipe (title,date,ingredient*,preparation,comment?,  nutrition,related*)!
+ * Titel: Einem Titel
+ * Date: Einem Datum
+ * Ingredient: Keine oder eine endliche Menge von Zutaten
+ * Präparation: Eine Zubereitung
+ * Comment: Optionales Kommentar
+ * Nutrition: Eine Nährwertliste
+ * Related: Keine oder eine endliche Menge verwandter Rezepte
 
 9. Entwerfen Sie eine XML Sprache für Fahranweisungen. Als Beispiel für Fahranweisungen mag driving.txt dienen. Auch wenn grob-granulare Lösungen möglich sind, sollte hier eine fein-granulare Lösung entwickelt werden, damit eine automatische Verarbeitung etwa durch einen "Navigationsasssistenten" möglich wäre. Konvertieren Sie driving.txt in die von Ihnen entwickekte XML Sprache!
 ><driveassistent>
