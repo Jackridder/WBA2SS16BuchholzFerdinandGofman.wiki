@@ -65,7 +65,7 @@ Ein Client baut immer eine Verbindung zum Server auf nach dem Requests / Respons
 * * Englischer Zeichensatz - Keine deutschen Umlaute
 * * Bei Kommunikation Extra Aufwand mit unterschiedlichen Tabellen (z. B. Englisch <-> Russisch)
 
-*ISO
+* ISO
 * * 256 unterschiedliche Zeichen
 * * Ersten 128 Zeichen von ASCII (0-127)
 * * In HTML Darstellung durch Zeichen-Entities (z. B. &uuml für u umlaut)
@@ -89,7 +89,6 @@ Ein Client baut immer eine Verbindung zum Server auf nach dem Requests / Respons
 * Ein XML Dokument ist wohlgeformt, wenn ein Dokument die Regeln von XML korrekt einhält. Beispiele für Regeln: 
 * * Alle Elemente müssen in korrekter Reihenfolge geschlossen werden
 * * Es gibt genau ein Wurzelknoten
-
 * Ein XML Dokument ist valide, wenn es einer bestimmten Grammatik folgt. Das kann zum Beispiel über ein XSD Schema oder einer Dokumenttypdefinition (DTD) definiert sein.
 
 
