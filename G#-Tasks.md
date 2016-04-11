@@ -81,10 +81,17 @@ Ein Client baut immer eine Verbindung zum Server auf nach dem Requests / Respons
 2. Erklären Sie das Konzept von Auszeichnungssprachen (Markup Landtages)!
 
 3. Was versteht man unter Marshalling?
+ * Marshalling bezeichnet das überführen von Requests (von Clients) oder Responses (von Servern) vom systemspezifischen Format in ein definiertes Übertragungsformat.
 
 4. Erklären Sie die Rolle und Bedeutung von Schemasprachen für den Datenaustausch im Web!
 
 5. Erklären Sie den Unterschied zwischen Wohlgeformtheit und Gültigkeit von XML Dokumenten!
+ * Ein XML Dokument ist wohlgeformt, wenn ein Dokument die Regeln von XML korrekt einhält. Beispiele für Regeln: 
+	** Alle Elemente müssen in korrekter Reihenfolge geschlossen werden
+	** Es gibt genau ein Wurzelknoten
+
+ * Ein XML Dokument ist valide, wenn es einer bestimmten Grammatik folgt. Das kann zum Beispiel über ein XSD Schema oder einer Dokumenttypdefinition (DTD) definiert sein.
+
 
 6. Was ist ein Element in einem XML Dokument?
 Elemente in XML werden durch folgende notation dargestellt: <element>…</element>
