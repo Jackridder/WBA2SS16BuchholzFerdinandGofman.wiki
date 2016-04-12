@@ -104,7 +104,8 @@ Elemente sind beliebig tief verschachtelbar und in der Regel gibt es auch nur ei
 		<monat>11</monat>
 		<jahr>1994</jahr>
 	</geburtsdatum>
-</person>```
+</person>
+```
 
 
 7. Erklären Sie das Konzept der namespaces!
@@ -143,7 +144,8 @@ Elemente sind beliebig tief verschachtelbar und in der Regel gibt es auch nur ei
 		<description></description>
 		<length></length>
 	</direction>
-</driveassistent>```
+</driveassistent>
+```
 10. Entwerfen Sie eine Schemasprache für die in der vorigen Aufgabe entwickelte XML Sprache!
 
 11. Schreiben Sie ein gültiges Instanzdokument für das Schema movies.xsd, das jedes deklarierte Element mindestens einmal verwendet!
