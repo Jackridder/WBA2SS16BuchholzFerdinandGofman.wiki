@@ -60,23 +60,23 @@ Ein Client baut immer eine Verbindung zum Server auf nach dem Requests / Respons
 
 1. Erklären Sie die Unterschiede geläufiger Standards für Zeichensätze im Web!
 * ASCII
-* * Tabelle mit maximal 256 Zeichen bzw 128 für 7 Bit pro Byte
-* * Ein Zeichen pro Byte
-* * Englischer Zeichensatz - Keine deutschen Umlaute
-* * Bei Kommunikation Extra Aufwand mit unterschiedlichen Tabellen (z. B. Englisch <-> Russisch)
+  * Tabelle mit maximal 256 Zeichen bzw 128 für 7 Bit pro Byte
+  * Ein Zeichen pro Byte
+  * Englischer Zeichensatz - Keine deutschen Umlaute
+  * Bei Kommunikation Extra Aufwand mit unterschiedlichen Tabellen (z. B. Englisch <-> Russisch)
 
 * ISO
-* * 256 unterschiedliche Zeichen
-* * Ersten 128 Zeichen von ASCII (0-127)
-* * In HTML Darstellung durch Zeichen-Entities (z. B. &uuml für u umlaut)
-* * Jede Region eigene ISO Tabelle für eigenen Sprachraum
+  * 256 unterschiedliche Zeichen
+  * Ersten 128 Zeichen von ASCII (0-127)
+  * In HTML Darstellung durch Zeichen-Entities (z. B. &uuml für u umlaut)
+  * Jede Region eigene ISO Tabelle für eigenen Sprachraum
 
 * Unicode
-* * Löst sämtliche Koderirungsprobleme bei Kommunikation im Internet
-* * Über 100000 Zeichen
-* * UTF-8 am häufigsten verwendet (8 Bit = 1 Byte)
-* * Ersten 127 Zeichen identisch mit ASCII
-* * Einfache Sortierung von UTF-8 Zeichen
+  * Löst sämtliche Koderirungsprobleme bei Kommunikation im Internet
+  * Über 100000 Zeichen
+  * UTF-8 am häufigsten verwendet (8 Bit = 1 Byte)
+  * Ersten 127 Zeichen identisch mit ASCII
+  * Einfache Sortierung von UTF-8 Zeichen
 
 2. Erklären Sie das Konzept von Auszeichnungssprachen (Markup Landtages)!
 
@@ -97,14 +97,14 @@ Elemente in XML werden durch folgende notation dargestellt: <element>…</elemen
 In der DTD (Document Type Definition) können für Elemente Typen definiert werden, dabei werden Name und mögliche Inhalte des Elements festgelegt.
 Elemente sind beliebig tief verschachtelbar und in der Regel gibt es auch nur ein Wurzelelement und viele Unterelemente. Beispiel:
 
-><person>
->	<name>Max</name>
->	<geburtsdatum>
->		<tag>7</tag>
->		<monat>11</monat>
->		<jahr>1994</jahr>
->	</geburtsdatum>
-></person>
+```<person>
+	<name>Max</name>
+	<geburtsdatum>
+		<tag>7</tag>
+		<monat>11</monat>
+		<jahr>1994</jahr>
+	</geburtsdatum>
+</person>```
 
 
 7. Erklären Sie das Konzept der namespaces!
@@ -119,31 +119,31 @@ Elemente sind beliebig tief verschachtelbar und in der Regel gibt es auch nur ei
  * Related: Keine oder eine endliche Menge verwandter Rezepte
 
 9. Entwerfen Sie eine XML Sprache für Fahranweisungen. Als Beispiel für Fahranweisungen mag driving.txt dienen. Auch wenn grob-granulare Lösungen möglich sind, sollte hier eine fein-granulare Lösung entwickelt werden, damit eine automatische Verarbeitung etwa durch einen "Navigationsasssistenten" möglich wäre. Konvertieren Sie driving.txt in die von Ihnen entwickekte XML Sprache!
-><driveassistent>
->	<start>
->		<address>
->			<street></street>
->			<city></city>
->			<zipcode></zipcode>
->			<state></state>
->		</address>
->	</start>
->	<destination>
->		<address>
->			<street></street>
->			<city></city>
->			<zipcode></zipcode>
->			<state></state>
->		</address>
->	</destination>
->	<directions>
->		<id></id>
->		<action></action>
->		<street></street>
->		<description></description>
->		<length></length>
->	</direction>
-></driveassistent>
+```<driveassistent>
+	<start>
+		<address>
+			<street></street>
+			<city></city>
+			<zipcode></zipcode>
+			<state></state>
+		</address>
+	</start>
+	<destination>
+		<address>
+			<street></street>
+			<city></city>
+			<zipcode></zipcode>
+			<state></state>
+		</address>
+	</destination>
+	<directions>
+		<id></id>
+		<action></action>
+		<street></street>
+		<description></description>
+		<length></length>
+	</direction>
+</driveassistent>```
 10. Entwerfen Sie eine Schemasprache für die in der vorigen Aufgabe entwickelte XML Sprache!
 
 11. Schreiben Sie ein gültiges Instanzdokument für das Schema movies.xsd, das jedes deklarierte Element mindestens einmal verwendet!
