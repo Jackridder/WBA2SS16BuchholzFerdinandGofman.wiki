@@ -97,7 +97,8 @@ Elemente in XML werden durch folgende notation dargestellt: <element>…</elemen
 In der DTD (Document Type Definition) können für Elemente Typen definiert werden, dabei werden Name und mögliche Inhalte des Elements festgelegt.
 Elemente sind beliebig tief verschachtelbar und in der Regel gibt es auch nur ein Wurzelelement und viele Unterelemente. Beispiel:
 
-```<person>
+```
+<person>
 	<name>Max</name>
 	<geburtsdatum>
 		<tag>7</tag>
@@ -120,7 +121,8 @@ Elemente sind beliebig tief verschachtelbar und in der Regel gibt es auch nur ei
  * Related: Keine oder eine endliche Menge verwandter Rezepte
 
 9. Entwerfen Sie eine XML Sprache für Fahranweisungen. Als Beispiel für Fahranweisungen mag driving.txt dienen. Auch wenn grob-granulare Lösungen möglich sind, sollte hier eine fein-granulare Lösung entwickelt werden, damit eine automatische Verarbeitung etwa durch einen "Navigationsasssistenten" möglich wäre. Konvertieren Sie driving.txt in die von Ihnen entwickekte XML Sprache!
-```<driveassistent>
+```
+<driveassistent>
 	<start>
 		<address>
 			<street></street>
