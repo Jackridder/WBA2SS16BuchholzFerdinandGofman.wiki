@@ -59,6 +59,7 @@ Ein Client baut immer eine Verbindung zum Server auf nach dem Requests / Respons
 ## Aufgaben für G2:
 
 1. Erklären Sie die Unterschiede geläufiger Standards für Zeichensätze im Web!
+
 * ASCII
   * Tabelle mit maximal 256 Zeichen bzw 128 für 7 Bit pro Byte
   * Ein Zeichen pro Byte
