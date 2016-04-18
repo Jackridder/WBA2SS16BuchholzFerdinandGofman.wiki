@@ -80,11 +80,15 @@ Ein Client baut immer eine Verbindung zum Server auf nach dem Requests / Respons
   * Einfache Sortierung von UTF-8 Zeichen  
 
 2. Erklären Sie das Konzept von Auszeichnungssprachen (Markup Landtages)!
+ * Auszeichnungssprachen sind für Maschinen lesbare Sprachen, welche beschreibt, wie Texte und andere Daten „aussehen“. Bei
+   Texten im speziellen wie sie formatiert und gegliedert sind. Die bekannteste Auszeichnungssprache ist HTML
+
 
 3. Was versteht man unter Marshalling?
  * Marshalling bezeichnet das überführen von Requests (von Clients) oder Responses (von Servern) vom systemspezifischen Format in ein definiertes Übertragungsformat.
 
 4. Erklären Sie die Rolle und Bedeutung von Schemasprachen für den Datenaustausch im Web!
+ * Schemasprachen sind eine Art Grammatik für den Aufbau bestimmter Dateien. Um die Gültigkeit (syntaktische Korrektheit) von XML Dateien zu überprüfen, gibt es spezielle XML-Schemata. Wenn die Datei das angegebene Schema erfüllt (wohlgeformt), gilt die Datei als gültig. Die Wohlgeformtheit von Dateien zum Datenaustausch im Internet ist wichtig, da sowohl die Quelle als auch das Ziel der Informationen eine gemeinsame Sprache sprechen müssen, damit der Empfänger (bspw. ein Client) die erhaltenen Informationen auswerten und verarbeiten kann. Ist diese gemeinsame Sprache gegeben, kann ein Informationsaustausch stattfinden. 
 
 5. Erklären Sie den Unterschied zwischen Wohlgeformtheit und Gültigkeit von XML Dokumenten!
  * Ein XML Dokument ist wohlgeformt, wenn ein Dokument die Regeln von XML korrekt einhält. Beispiele für Regeln: 
@@ -109,6 +113,8 @@ Elemente sind beliebig tief verschachtelbar und in der Regel gibt es auch nur ei
 </person>
 ```
 7. Erklären Sie das Konzept der namespaces!
+ * Namespaces sind eine Methode um Namenkonflikte in der Programmierung vorzubeugen. Die namespaces sind vergleichbar mit einem Ordner. In zwei Unterschiedlichen Ordnern können Dateien mit demselben Namen liegen, aber nicht beide Dateien in einem Ordner. Dadurch wird gewährleistet, dass die vergebenen Namen eindeutig sind und es keine Konflikte beim Datenaustausch gibt.
+
 
 8. Erklären Sie den folgenden regulären Ausdruck recipe (title,date,ingredient*,preparation,comment?,  nutrition,related*)!
  * Titel: Einem Titel
