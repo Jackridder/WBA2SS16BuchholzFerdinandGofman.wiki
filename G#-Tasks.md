@@ -78,7 +78,6 @@ Ein Client baut immer eine Verbindung zum Server auf nach dem Requests / Respons
   * UTF-8 am häufigsten verwendet (8 Bit = 1 Byte)
   * Ersten 127 Zeichen identisch mit ASCII
   * Einfache Sortierung von UTF-8 Zeichen
-  
 2. Erklären Sie das Konzept von Auszeichnungssprachen (Markup Landtages)!
 
 3. Was versteht man unter Marshalling?
@@ -108,8 +107,6 @@ Elemente sind beliebig tief verschachtelbar und in der Regel gibt es auch nur ei
 	</geburtsdatum>
 </person>
 ```
-
-
 7. Erklären Sie das Konzept der namespaces!
 
 8. Erklären Sie den folgenden regulären Ausdruck recipe (title,date,ingredient*,preparation,comment?,  nutrition,related*)!
