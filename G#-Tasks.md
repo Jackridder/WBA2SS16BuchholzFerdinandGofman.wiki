@@ -77,7 +77,7 @@ Ein Client baut immer eine Verbindung zum Server auf nach dem Requests / Respons
   * Über 100000 Zeichen
   * UTF-8 am häufigsten verwendet (8 Bit = 1 Byte)
   * Ersten 127 Zeichen identisch mit ASCII
-  * Einfache Sortierung von UTF-8 Zeichen
+  * Einfache Sortierung von UTF-8 Zeichen  
 2. Erklären Sie das Konzept von Auszeichnungssprachen (Markup Landtages)!
 
 3. Was versteht man unter Marshalling?
