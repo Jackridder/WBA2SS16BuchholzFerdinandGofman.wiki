@@ -10,3 +10,4 @@ Auf dieser Seite sind die Ergebnisse, der einzelnen Aufgaben die für den nächs
 * Daniel Buchholz: [Lösung](https://github.com/Jackridder/WBA2SS16BuchholzFerdinandGofman/tree/Dansel94/Dansel94/Workshop/Workshop_1)
 
 ###Expose: 
+* [Expose Vorschlag] (https://github.com/Jackridder/WBA2SS16BuchholzFerdinandGofman/blob/nicoferdinand/Workshop/Expose/WBA2%20Expose.pdf)
