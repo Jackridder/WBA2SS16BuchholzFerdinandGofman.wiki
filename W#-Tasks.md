@@ -8,3 +8,4 @@ Auf dieser Seite sind die Ergebnisse, der einzelnen Aufgaben die für den nächs
 * Daniel Gofman: [Lösung](https://github.com/Jackridder/WBA2SS16BuchholzFerdinandGofman/tree/DanielG/danielg/w1)
 * Nico Ferdinand: [Lösung](https://github.com/Jackridder/WBA2SS16BuchholzFerdinandGofman/tree/nicoferdinand/Workshop/Teil1)
 * Daniel Buchholz: [Lösung](https://github.com/Jackridder/WBA2SS16BuchholzFerdinandGofman/tree/Dansel94/Dansel94/Workshop/Workshop_1)
+###Expose: 
